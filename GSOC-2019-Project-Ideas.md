@@ -1,6 +1,6 @@
 Here are some ideas for GSoC students in 2019. This list is by no means exhaustive; if you have an idea that you think would be a good GSoC project, please [create an issue](https://github.com/dask/dask/issues) and discuss it with the community before submitting your proposal.
 
-## Cythonize Parts of the Scheduler
+## Cythonize Parts of Dask's Core Algorithms
 
 **Potential Mentors:** Jim Crist
 
