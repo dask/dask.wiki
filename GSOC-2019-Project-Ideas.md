@@ -1,3 +1,7 @@
+Thanks for your interest in applying for Google Summer of Code with Dask. Please see the [[student instructions page|Google Summer of Code Student Instructions]] for full instructions.
+
+---
+
 Here are some ideas for GSoC students in 2019. This list is by no means exhaustive; if you have an idea that you think would be a good GSoC project, please [create an issue](https://github.com/dask/dask/issues) and discuss it with the community before submitting your proposal.
 
 ## Cythonize Parts of Dask's Core Algorithms
