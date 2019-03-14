@@ -14,7 +14,7 @@ Thanks for your interest in applying for Google Summer of Code with Dask. All ap
   - Submit your application as a new Pull Request to that repository. This allows adding inline comments when reviewing your application.
   - Comment on [gitter](https://gitter.im/dask/dask) with a link to your application when you're ready for review, pinging the mentor for the project you're interested (e.g. `@their_username`)
 
-5. Submit your application to the Google Summer of Code Website. The application due date is April 9th, 2019. We suggest submitting your application at least a few days before then, as the website sometimes crashes on the due date due to excess load. See the [Google Summer of Code Website](https://summerofcode.withgoogle.com/) for more information.
+5. Submit your application to the Google Summer of Code Website. Dask is participating under the "NumFocus" umbrella organization - this is the organization you will select when submitting. The application due date is April 9th, 2019. We suggest submitting your application at least a few days before then, as the website sometimes crashes on the due date due to excess load. See the [Google Summer of Code Website](https://summerofcode.withgoogle.com/) for more information.
 
 # Application Template
 
