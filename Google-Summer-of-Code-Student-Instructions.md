@@ -11,6 +11,7 @@ Thanks for your interest in applying for Google Summer of Code with Dask. All ap
 4. Develop your application, following the application template below. We suggest developing your application in the open, so others may review your application before you submit it to Google. A good way to do this would be:
   
   - Create a new repository on Github (titled something like "GSoC Application")
+  - Write your application in a text-based format like [markdown](https://guides.github.com/features/mastering-markdown/) (`.md` file) or [reStructuredText](https://github.com/ralsina/rst-cheatsheet/blob/master/rst-cheatsheet.rst) (`.rst` file). Using a text-based format allows using GitHub's reviewing features when reviewing your application.
   - Submit your application as a new Pull Request to that repository. This allows adding inline comments when reviewing your application.
   - Comment on [gitter](https://gitter.im/dask/dask) with a link to your application when you're ready for review, pinging the mentor for the project you're interested (e.g. `@their_username`)
 
