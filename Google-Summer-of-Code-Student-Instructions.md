@@ -20,7 +20,7 @@ Thanks for your interest in applying for Google Summer of Code with Dask. All ap
   - Create a new repository on Github (titled something like "GSoC Application")
   - Write your application in a text-based format like [markdown](https://guides.github.com/features/mastering-markdown/) (`.md` file) or [reStructuredText](https://github.com/ralsina/rst-cheatsheet/blob/master/rst-cheatsheet.rst) (`.rst` file). Using a text-based format allows using GitHub's reviewing features when reviewing your application.
   - Submit your application as a new Pull Request to that repository. This allows adding inline comments when reviewing your application.
-  - Comment on [gitter](https://gitter.im/dask/dask) with a link to your application when you're ready for review, pinging the mentor for the project you're interested (e.g. `@their_username`)
+  - Comment on [the GSoC issue thread](https://github.com/dask/dask/issues/7250) with a link to your application when you're ready for review, pinging the mentor for the project you're interested (e.g. `@their_username`)
 
 5. Submit your application to the Google Summer of Code Website. Dask is participating under the "NumFocus" umbrella organization - this is the organization you will select when submitting. The application due date is April 9th, 2019. We suggest submitting your application at least a few days before then, as the website sometimes crashes on the due date due to excess load. See the [Google Summer of Code Website](https://summerofcode.withgoogle.com/) for more information.
 
@@ -76,4 +76,4 @@ Answer the following questions in your application:
 
 ## Pull Request Requirement
 
-Please provide a brief summary of your contributions to Dask so far, including unmerged work. You must include at least one link to a merged pull request proving that you satisfied this requirement.
+Please provide a brief summary of your contributions to Dask so far, including unmerged work. You must include at least one link showing that you satisfied this requirement.
