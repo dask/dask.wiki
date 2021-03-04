@@ -6,7 +6,14 @@ Thanks for your interest in applying for Google Summer of Code with Dask. All ap
 
 2. Go through our [Development Guidelines](https://docs.dask.org/en/latest/develop.html) page to see how to get started developing Dask.
 
-3. We require all applicants have submitted a Pull Request (PR) to Dask before the application due date. Fixing any [existing issue](https://github.com/dask/dask/issues) is sufficient - for a list of good beginner issues see [here](https://github.com/dask/dask/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22). In the body of the PR please indicate that you are interested in GSoC so we can prioritize reviewing your PR.
+3. We require all applicants have submitted a Pull Request (PR) to Dask before the application due date. So we can prioritize reviewing your PR, please indicate that you are interested in GSoC in the body of your PR and leave a comment linking to it from [the GSoC issue thread](https://github.com/dask/dask/issues/7250).
+
+    Fixing any existing issue is sufficient - for a list of good beginner issues see:
+    - [dask good first issues](https://github.com/dask/dask/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
+    - [dask-distributed good first issues](https://github.com/dask/distributed/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Issue%22)
+    - [dask-ml good first issues](https://github.com/dask/dask-ml/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
+    - [dask-examples good first issues](https://github.com/dask/dask-examples/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
+
 
 4. Develop your application, following the application template below. We suggest developing your application in the open, so others may review your application before you submit it to Google. A good way to do this would be:
   
