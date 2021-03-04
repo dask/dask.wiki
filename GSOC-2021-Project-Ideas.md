@@ -1,4 +1,4 @@
-Thanks for your interest in applying for Google Summer of Code with Dask. Please see the [[student instructions page|Google Summer of Code Student Instructions]] for full instructions.
+Thanks for your interest in applying for Google Summer of Code with Dask. We welcome and encourage applications from people in under-represented groups in tech. Please see the [[student instructions page|Google Summer of Code Student Instructions]] for full instructions.
 
 ---
 
