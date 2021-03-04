@@ -1,4 +1,6 @@
-Thanks for your interest in applying for Google Summer of Code with Dask. All applicants should do the following steps:
+Thanks for your interest in applying for Google Summer of Code with Dask. We welcome and encourage applications from people in under-represented groups in tech. 
+
+All applicants should do the following steps:
 
 # Application Steps
 
