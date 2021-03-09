@@ -10,7 +10,7 @@ All applicants should do the following steps:
 
 3. We require all applicants have submitted a Pull Request (PR) to Dask before the application due date. So we can prioritize reviewing your PR, please indicate that you are interested in GSoC in the body of your PR and leave a comment linking to it from [the GSoC issue thread](https://github.com/dask/dask/issues/7250).
 
-    Fixing any existing issue, or making a contribution to [dask-tutorial](https://github.com/dask/dask-tutorial/) or [dask-examples](https://github.com/dask/dask-examples) is sufficient. You can share your plan and ask for advice in the issue thread, and other Dask developers will try to guide you. For a list of good beginner issues see:
+    Fixing any existing issue, or making a contribution to [dask-tutorial](https://github.com/dask/dask-tutorial/) or [dask-examples](https://github.com/dask/dask-examples) is sufficient. You can share your plan and ask for advice in the issue thread, and other Dask developers will try to guide you. For a list of good places to start see:
     - [dask good first issues](https://github.com/dask/dask/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
     - [dask-distributed good first issues](https://github.com/dask/distributed/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Issue%22)
     - [dask-ml good first issues](https://github.com/dask/dask-ml/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
