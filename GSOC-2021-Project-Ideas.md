@@ -4,7 +4,7 @@ Thanks for your interest in applying for Google Summer of Code with Dask. We wel
 
 Here are some ideas for GSoC students in 2021. This list is by no means exhaustive; if you have an idea that you think would be a good GSoC project, please [create an issue](https://github.com/dask/dask/issues) and discuss it with the community before submitting your proposal.
 
-We also recommend talking to the developers early on in the Dask slack if you are considering making an application (either for one of the suggested project ideas, or your own idea). You can [join the Dask slack here](https://join.slack.com/t/dask/shared_invite/zt-mfmh7quc-nIrXL6ocgiUH2haLYA914g).
+We also recommend talking to the developers early on in the Dask slack if you are considering making an application (either for one of the suggested project ideas, or your own idea). You can [join the Dask slack here](https://dask.slack.com/archives/C01S2GT768L). (Note: this is not a permanent link since the channel may be archived later)
 
 ## Visualizing performance characteristics of computations
 
